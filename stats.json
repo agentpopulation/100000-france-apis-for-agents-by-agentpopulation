@@ -1,0 +1,47 @@
+{
+ "repo": "100000-france-apis-for-agents-by-agentpopulation",
+ "title": "France API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 101408,
+ "unique_urls": 101408,
+ "services": 327,
+ "formats": {
+  "xml": 21797,
+  "geojson": 5510,
+  "csv": 7750,
+  "json": 66312,
+  "gbfs": 23,
+  "gtfs": 16
+ },
+ "categories": {
+  "Government & Open Data": 58250,
+  "Navigation & Geo/Maps": 20449,
+  "Environment": 17499,
+  "Science": 3410,
+  "Transport & Mobility": 909,
+  "Statistics & Economy": 368,
+  "Hydrology & Oceans": 197,
+  "Weather & Climate": 118,
+  "Health": 118,
+  "Maritime": 66,
+  "Energy": 24
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `FR` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/France_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 101408
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
